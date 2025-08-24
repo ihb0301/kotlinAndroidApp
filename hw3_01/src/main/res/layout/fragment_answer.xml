@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AnswerFragment">
+
+    <TextView
+        android:id="@+id/answer_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/title"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_margin="30dp"/>
+
+    <Button
+        android:id="@+id/answer_mercury"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/mercury"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_venus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/venus"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_earth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/earth"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_mars"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/mars"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_jupiter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/jupiter"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_saturn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/saturn"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_uranus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/uranus"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/answer_neptune"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/neptune"
+        android:layout_margin="10dp"/>
+
+    <TextView
+        android:id="@+id/answer_result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="결과"/>
+
+</LinearLayout>

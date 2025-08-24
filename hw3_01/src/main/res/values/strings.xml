@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">hw3_01</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title">Planet Quiz</string>
+    <string name="q1">What is the largest planet?</string>
+    <string name="q2">Which planet has the most moons?</string>
+    <string name="q3">Which planet spins on its side?</string>
+    <string name="mercury">MERCURY</string>
+    <string name="venus">VENUS</string>
+    <string name="earth">EARTH</string>
+    <string name="mars">MARS</string>
+    <string name="jupiter">JUPITER</string>
+    <string name="saturn">SATURN</string>
+    <string name="uranus">URANUS</string>
+    <string name="neptune">NEPTUNE</string>
+    <string name="jupiter_answer">목성은 가장 큰 행성으로, 다른 행성들을 모두 합친 질량의 2.5배에 해당한다</string>
+    <string name="saturn_answer">토성은 가장 많은 위성을 갖고 있으며, 총 82개의 위성이 있다</string>
+    <string name="uranus_answer">천왕성은 회전축이 태양과 거의 직각을 이루고 있어, 옆으로 누워서 자전한다</string>
+    <string name="fail">틀렸습니다</string>
+</resources>

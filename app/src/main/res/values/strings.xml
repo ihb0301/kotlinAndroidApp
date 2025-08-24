@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">kotlinAndroidApp</string>
+    <string name="first_name">First name:</string>
+    <string name="first_name_text">First name:</string>
+    <string name="last_name_text">Last name:</string>
+    <string name="enter_button_text">Enter</string>
+    <string name="welcome_to_the_app">Welcome to the app</string>
+    <string name="please_enter_a_name">Please enter a full name!</string>
+
+    <string name="title">Create an RGB Color</string>
+    <string name="title_description">Add two hexadecimal characters between 0-9, A-F or a-f without the \'#\' for each channel</string>
+    <string name="red_channel">Red Channel</string>
+    <string name="green_channel">Green Channel</string>
+    <string name="blue_channel">Blue Channel</string>
+    <string name="create_rgb">CREATE RGB COLOR</string>
+    <string name="create_display">Created color display panel</string>
+    <string name="please_enter_rgb">Please enter a full RGB color!</string>
+</resources>
